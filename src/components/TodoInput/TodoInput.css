@@ -1,0 +1,26 @@
+.inputWrapper {
+  position: relative; /* 기준점 */
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.TodoInputText {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 16px;
+}
+.createBtn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
